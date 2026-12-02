@@ -347,7 +347,10 @@ export const en: Dictionary = {
           { value: "371", label: "automated tests" },
           { value: "11", label: "injection machines covered" },
         ],
-        links: [{ label: "Read the case study", href: "#case" }],
+        links: [
+          { label: "Read the case study", href: "#case" },
+          { label: "Watch the videos", href: "#case-videos" },
+        ],
         note: "Internal factory system",
       },
       {
@@ -530,6 +533,23 @@ export const en: Dictionary = {
       "The shop floor corrects the model: defects only show up at sorting, operators recognize parts by photo, and scrap arrives in pairs.",
       "Trustworthy data comes from never deleting anything: the scrap that counted twice was found and fixed with the user, by reversal, without losing history.",
       "Training the people who use it is part of the delivery: a manual per role, videos and support at the station.",
+    ],
+    videosTitle: "Video tutorials",
+    videosLead: "The tutorials I recorded to train the factory staff, one per role (in Portuguese).",
+    videosCta: "Watch on YouTube",
+    videos: [
+      {
+        title: "Station tablet: inspector, packers, shipping and grinder",
+        href: "https://www.youtube.com/watch?v=8KeNBkHYbn8",
+      },
+      {
+        title: "Production planning and management: batches, records and dashboard",
+        href: "https://www.youtube.com/watch?v=AU3-T0VNHQc",
+      },
+      {
+        title: "Quality: defects, mixed orders and dashboard",
+        href: "https://www.youtube.com/watch?v=7XvHubbOusw",
+      },
     ],
     stack: [
       "Python",

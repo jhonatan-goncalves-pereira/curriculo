@@ -33,6 +33,11 @@ export interface CaseStudy {
   results: string[];
   learningsTitle: string;
   learnings: string[];
+  /** Public tutorial videos (titles only: no thumbnails, they may show real data). */
+  videosTitle: string;
+  videosLead: string;
+  videosCta: string;
+  videos: { title: string; href: string }[];
   stack: string[];
   note: string;
   /** Labels inside the illustrated tablet screen (fictional, neutral data). */

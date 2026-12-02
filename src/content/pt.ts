@@ -348,7 +348,10 @@ export const pt: Dictionary = {
           { value: "371", label: "testes automáticos" },
           { value: "11", label: "injetoras atendidas" },
         ],
-        links: [{ label: "Ler o estudo de caso", href: "#case" }],
+        links: [
+          { label: "Ler o estudo de caso", href: "#case" },
+          { label: "Ver os vídeos", href: "#case-videos" },
+        ],
         note: "Sistema interno da fábrica",
       },
       {
@@ -531,6 +534,23 @@ export const pt: Dictionary = {
       "O chão de fábrica corrige o modelo: o defeito só aparece na seleção, a operadora reconhece a peça pela foto e o refugo chega em pares.",
       "Dado confiável vem de não apagar nada: o refugo que contava em dobro foi achado e corrigido com a usuária, por estorno, sem perder o histórico.",
       "Treinar quem usa faz parte da entrega: manual por função, vídeo e acompanhamento no posto.",
+    ],
+    videosTitle: "Vídeos tutoriais",
+    videosLead: "Os tutoriais que gravei para o treinamento da fábrica, um por função.",
+    videosCta: "Assistir no YouTube",
+    videos: [
+      {
+        title: "Totem: inspetor, embaladores, expedição e triturador",
+        href: "https://www.youtube.com/watch?v=8KeNBkHYbn8",
+      },
+      {
+        title: "PCP e gerência: remessas, cadastros e painel",
+        href: "https://www.youtube.com/watch?v=AU3-T0VNHQc",
+      },
+      {
+        title: "Qualidade: defeitos, sortido e painel",
+        href: "https://www.youtube.com/watch?v=7XvHubbOusw",
+      },
     ],
     stack: [
       "Python",
