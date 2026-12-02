@@ -2,7 +2,7 @@
 
 import type { CaseStudy as CaseStudyContent } from "@/content/types";
 import { useT } from "@/lib/hooks";
-import { Check } from "../ui/Icons";
+import { ArrowUpRight, Check, Play } from "../ui/Icons";
 import { Reveal } from "../ui/Reveal";
 import { SectionHeading } from "../ui/SectionHeading";
 
@@ -169,6 +169,39 @@ export function CaseStudy() {
             </ul>
           </Reveal>
         </div>
+
+        <Reveal>
+          <div id="case-videos" className="mt-20 scroll-mt-28">
+            <h3 className="text-[1.5rem] font-medium tracking-tight">{c.videosTitle}</h3>
+            <p className="mt-2 max-w-[60ch] text-pretty text-muted">{c.videosLead}</p>
+            <ul className="mt-6 grid gap-3 sm:grid-cols-3">
+              {c.videos.map((video, i) => (
+                <li key={video.href}>
+                  <a
+                    href={video.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="panel group flex h-full flex-col gap-4 p-5 transition-colors hover:border-mint/50"
+                  >
+                    <span className="flex items-center justify-between">
+                      <span className="grid size-10 place-items-center rounded-full bg-mint/15 text-mint">
+                        <Play />
+                      </span>
+                      <span className="font-mono text-[0.7rem] text-dim">
+                        YouTube · {String(i + 1).padStart(2, "0")}
+                      </span>
+                    </span>
+                    <span className="text-pretty font-medium leading-snug">{video.title}</span>
+                    <span className="mt-auto flex items-center gap-1.5 text-[0.86rem] text-muted transition-colors group-hover:text-mint">
+                      {c.videosCta}
+                      <ArrowUpRight className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </Reveal>
 
         <Reveal>
           <ul className="mt-14 flex flex-wrap gap-1.5">
