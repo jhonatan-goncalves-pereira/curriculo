@@ -290,7 +290,7 @@ const VISUALS: Record<ProjectId, () => React.JSX.Element> = {
   tcc: Tcc,
   bi: Bi,
   qa: Qa,
-  ppi: Ppi,
+  ppi: Ppi, portugues: Qa, ouro: Pulso,
 };
 
 export function ProjectVisual({ id }: { id: ProjectId }) {
