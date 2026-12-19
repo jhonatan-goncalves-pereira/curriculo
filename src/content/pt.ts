@@ -5,9 +5,9 @@ const GH = "https://github.com/jhonatan-goncalves-pereira";
 
 export const pt: Dictionary = {
   meta: {
-    title: "Jhonatan Gonçalves — Desenvolvedor Full Stack · Sistemas & Infra",
+    title: "Jhonatan Gonçalves — Desenvolvedor Full Stack · QA & IA aplicada",
     description:
-      "Desenvolvedor Full Stack e Analista de Sistemas com sistemas em produção na saúde pública e na universidade. React, Next.js, TypeScript, Java/Spring Boot, Node.js, infraestrutura Linux com Proxmox, testes automatizados, BI e Edge AI.",
+      "Desenvolvedor Full Stack, QA e IA aplicada, com sistemas em produção na saúde pública e na universidade. React, Next.js, TypeScript, Java/Spring Boot, Node.js, infraestrutura Linux com Proxmox, testes automatizados, BI e Edge AI.",
     cv: `${BASE_PATH}/cv-jhonatan-goncalves-pereira.pdf`,
   },
   nav: {
@@ -28,7 +28,7 @@ export const pt: Dictionary = {
   hero: {
     status: "Disponível para vagas remotas e projetos",
     rolesPrefix: "Desenvolvedor Full Stack",
-    roles: ["Saúde digital", "Sistemas & Infra", "Automação de QA", "BI & Dados"],
+    roles: ["QA & automação", "IA aplicada", "Sistemas & Infra", "Produtos próprios"],
     lead: "Entrego de ponta a ponta: da interface em React à API em Java ou Node, do banco de dados ao servidor que mantém tudo no ar. Meus sistemas rodam em produção numa universidade pública, numa secretaria municipal de saúde e no chão de uma fábrica.",
     noteHand: "336 pares, 99,4%",
     noteSystem: "336 pares registrados, 99,4% de qualidade",
@@ -333,11 +333,11 @@ export const pt: Dictionary = {
   projects: {
     eyebrow: "Projetos",
     title: ["Trabalho", "selecionado"],
-    lead: "Sete entregas que mostram o alcance: indústria, visão computacional, firmware, pesquisa, análise de dados e qualidade.",
+    lead: "Nove entregas: dois produtos próprios — Português em Questões e Encontrando o Ouro, separados e com links oficiais — mais indústria, visão computacional, firmware, pesquisa, dados e QA. Primeira venda e primeiro assinante já conquistados, sem expor nenhum cliente.",
     all: "Ver todos os repositórios",
     items: [
       {
-        id: "oee",
+        id: "portugues", kicker: "Produto próprio · Educação", title: "Português em Questões", description: "Plataforma de treino de português para concursos: questões comentadas, simulados, revisão inteligente e trilha de estudo, com assinatura e comunidade. Produto separado e no ar, com a primeira venda e o primeiro assinante já conquistados — prova de tração sem expor nenhum cliente.", stack: ["Next.js", "TypeScript", "Supabase", "Hotmart", "QA automatizado"], metrics: [{ value: "1ª", label: "venda e assinante" }], links: [{ label: "Links oficiais", href: "https://portugues-em-questoes-links.vercel.app" }, { label: "GitHub", href: `${GH}/portugues-em-questoes-site` }], note: "Produto próprio, separado dos sistemas institucionais." }, { id: "ouro", kicker: "Produto próprio · Conteúdo", title: "Encontrando o Ouro", description: "Projeto de conteúdo e comunidade no Instagram, com identidade, pauta e funil próprios, construído e operado de forma independente do Português em Questões.", stack: ["Conteúdo", "Instagram", "Comunidade", "IA aplicada"], links: [{ label: "Instagram", href: "https://www.instagram.com/encontrando_o_ouro/" }], note: "Produto próprio, separado do Português em Questões." }, { id: "oee",
         kicker: "Indústria · em uso na linha",
         title: "Esplêndida OEE",
         description:
