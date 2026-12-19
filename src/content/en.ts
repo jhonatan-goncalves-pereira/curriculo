@@ -208,7 +208,7 @@ export const en: Dictionary = {
       {
         company: "URCA · Regional University of Cariri",
         mark: "UR",
-        role: "Full Stack Developer · QA & Applied AIstructure Analyst",
+        role: "Full Stack Developer · Systems & Infrastructure Analyst",
         period: "Aug 2024 — Present",
         location: "Crato, Brazil",
         current: true,
