@@ -5,9 +5,9 @@ const GH = "https://github.com/jhonatan-goncalves-pereira";
 
 export const en: Dictionary = {
   meta: {
-    title: "Jhonatan Gonçalves — Full Stack Developer · Systems & Infra",
+    title: "Jhonatan Gonçalves — Full Stack Developer · QA & Applied AI",
     description:
-      "Full Stack Developer with systems in production in public health and higher education. React, Next.js, TypeScript, Java/Spring Boot, Node.js, Linux infrastructure on Proxmox, test automation, BI and Edge AI. Open to remote roles.",
+      "Full Stack Developer with systems in production in public health and higher education. React, Next.js, TypeScript, Java/Spring Boot, Node.js, Linux infrastructure on Proxmox, QA automation, applied AI and own products live: Português em Questões and Encontrando o Ouro. Open to remote roles.",
     cv: `${BASE_PATH}/cv-jhonatan-goncalves-pereira-en.pdf`,
   },
   nav: {
@@ -28,7 +28,7 @@ export const en: Dictionary = {
   hero: {
     status: "Open to remote roles · UTC−3",
     rolesPrefix: "Full Stack Developer",
-    roles: ["Digital Health", "Systems & Infra", "QA Automation", "BI & Data"],
+    roles: ["QA & automation", "Applied AI", "Systems & Infra", "Own products"],
     lead: "I ship end to end, from the React interface to the Java or Node API, and from the database to the server that keeps it all running. My systems run in production at a public university, a city health department and a factory floor.",
     noteHand: "336 pairs, 99.4%",
     noteSystem: "336 pairs logged, 99.4% quality",
@@ -208,7 +208,7 @@ export const en: Dictionary = {
       {
         company: "URCA · Regional University of Cariri",
         mark: "UR",
-        role: "Full Stack Developer · Systems & Infrastructure Analyst",
+        role: "Full Stack Developer · QA & Applied AIstructure Analyst",
         period: "Aug 2024 — Present",
         location: "Crato, Brazil",
         current: true,
@@ -332,11 +332,11 @@ export const en: Dictionary = {
   projects: {
     eyebrow: "Projects",
     title: ["Selected", "work"],
-    lead: "Seven deliveries that show the range: industry, computer vision, firmware, research, data analysis and quality.",
+    lead: "Nine deliveries: two own products — Português em Questões and Encontrando o Ouro, kept separate with official links — plus industry, computer vision, firmware, research, data and QA. First sale and first subscriber already earned, without exposing any client.",
     all: "View all repositories",
     items: [
       {
-        id: "oee",
+        id: "portugues", kicker: "Own product · Education", title: "Português em Questões", description: "Portuguese exam-training platform: commented questions, mock exams, smart review and a study path, with subscription and community. A separate live product, with its first sale and first subscriber already earned — proof of traction without exposing any client.", stack: ["Next.js", "TypeScript", "Supabase", "Hotmart", "QA automation"], metrics: [{ value: "1st", label: "sale and subscriber" }], links: [{ label: "Official links", href: "https://portugues-em-questoes-links.vercel.app" }, { label: "GitHub", href: `${GH}/portugues-em-questoes-site` }], note: "Own product, separate from institutional systems." }, { id: "ouro", kicker: "Own product · Content", title: "Encontrando o Ouro", description: "Content and community project on Instagram, with its own identity, editorial line and funnel, built and run independently from Português em Questões.", stack: ["Content", "Instagram", "Community", "Applied AI"], links: [{ label: "Instagram", href: "https://www.instagram.com/encontrando_o_ouro/" }], note: "Own product, separate from Português em Questões." }, { id: "oee",
         kicker: "Industry · in use on the line",
         title: "Esplêndida OEE",
         description:
