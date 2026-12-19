@@ -11,7 +11,7 @@ export type SectionId =
   | "education"
   | "contact";
 
-export type ProjectId = "oee" | "vision" | "pulso" | "tcc" | "bi" | "qa" | "ppi";
+export type ProjectId = "oee" | "vision" | "pulso" | "tcc" | "bi" | "qa" | "ppi" | "portugues" | "ouro";
 
 /** A long-form case study (today: the shop-floor OEE system from the PNAAT residency). */
 export interface CaseStudy {
