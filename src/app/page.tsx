@@ -1,5 +1,6 @@
 import { AppController } from "@/components/providers/AppController";
 import { About } from "@/components/sections/About";
+import { Company } from "@/components/sections/Company";
 import { Contact } from "@/components/sections/Contact";
 import { Education } from "@/components/sections/Education";
 import { Experience } from "@/components/sections/Experience";
@@ -35,6 +36,7 @@ export default function Home() {
       <main id="main" className="relative z-10">
         <Hero />
         <Marquee />
+        <Company />
         <Products />
         <About />
         <Experience />

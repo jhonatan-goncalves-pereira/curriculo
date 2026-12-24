@@ -13,6 +13,14 @@ export const SITE = {
   timeZone: "America/Fortaleza",
 } as const;
 
+/** Gonçalves Pereira Tecnologia: a empresa do Jhonatan (marca e site próprios). */
+export const COMPANY = {
+  url: "https://goncalves-pereira-tecnologia.vercel.app/",
+  instagram: "https://www.instagram.com/gpereiratecnologia/",
+  whatsapp: "https://wa.me/5588992909975",
+  healthPanel: "https://painel-saude-nu.vercel.app/",
+} as const;
+
 /** Order drives the 3D tag sphere in the skills section. */
 export const TECH_CLOUD = [
   "React",

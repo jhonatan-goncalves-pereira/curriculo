@@ -77,15 +77,15 @@ export function Nav() {
                 J<span className="text-mint">G</span>
               </span>
             </span>
-            <span className="sr-only lg:hidden">{SITE.shortName}</span>
-            <span className="hidden text-[0.92rem] font-medium tracking-tight lg:block">
+            <span className="sr-only xl:hidden">{SITE.shortName}</span>
+            <span className="hidden text-[0.92rem] font-medium tracking-tight xl:block">
               Jhonatan <span className="accent text-[1.12em] text-muted">Gonçalves</span>
             </span>
           </a>
 
           <nav
             aria-label="Principal"
-            className={`hidden items-center rounded-full border p-1 transition-[background-color,border-color] duration-500 md:flex ${
+            className={`hidden items-center rounded-full border p-1 transition-[background-color,border-color] duration-500 lg:flex ${
               scrolled
                 ? "border-line bg-ink-2/75 backdrop-blur-xl"
                 : "border-transparent bg-transparent"
@@ -98,7 +98,7 @@ export function Nav() {
                   key={item.id}
                   href={`#${item.id}`}
                   aria-current={isActive ? "true" : undefined}
-                  className={`relative rounded-full px-4 py-2 text-[0.86rem] transition-colors ${
+                  className={`relative rounded-full px-2.5 py-2 text-[0.86rem] transition-colors xl:px-4 ${
                     isActive ? "text-ink" : "text-muted hover:text-fg"
                   }`}
                 >
@@ -119,7 +119,7 @@ export function Nav() {
             <button
               type="button"
               onClick={() => paletteOpen.set(true)}
-              className="hidden h-10 items-center gap-2 rounded-full border border-line bg-ink-2/60 px-3.5 text-dim backdrop-blur-md transition-colors hover:border-fg/25 hover:text-fg md:flex"
+              className="hidden h-10 items-center gap-2 rounded-full border border-line bg-ink-2/60 px-3.5 text-dim backdrop-blur-md transition-colors hover:border-fg/25 hover:text-fg md:flex lg:max-xl:hidden"
             >
               <Search className="text-[0.95rem]" />
               <span className="sr-only">{t.nav.search}</span>
@@ -129,7 +129,7 @@ export function Nav() {
             <a
               href={t.meta.cv}
               download
-              className="hidden h-10 items-center gap-2 rounded-full bg-fg px-4 text-[0.86rem] font-medium text-ink transition-transform hover:scale-[1.03] active:scale-95 sm:flex"
+              className="hidden h-10 items-center gap-2 rounded-full bg-fg px-4 text-[0.86rem] font-medium text-ink transition-transform hover:scale-[1.03] active:scale-95 whitespace-nowrap sm:flex"
             >
               {t.nav.cta}
               <Download className="text-[0.95rem]" />
@@ -141,7 +141,7 @@ export function Nav() {
               aria-expanded={menu}
               aria-controls="mobile-menu"
               aria-label={menu ? t.nav.close : t.nav.menu}
-              className="relative grid size-10 place-items-center rounded-full border border-line bg-ink-2/70 backdrop-blur-md md:hidden"
+              className="relative grid size-10 place-items-center rounded-full border border-line bg-ink-2/70 backdrop-blur-md lg:hidden"
             >
               <span
                 className={`absolute h-px w-4 bg-fg transition-transform duration-300 ${
@@ -165,7 +165,7 @@ export function Nav() {
             role="dialog"
             aria-modal="true"
             aria-label="Menu"
-            className="fixed inset-0 z-[45] flex flex-col bg-ink/95 px-6 pb-8 pt-24 backdrop-blur-2xl md:hidden"
+            className="fixed inset-0 z-[45] flex flex-col bg-ink/95 px-6 pb-8 pt-24 backdrop-blur-2xl lg:hidden"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
