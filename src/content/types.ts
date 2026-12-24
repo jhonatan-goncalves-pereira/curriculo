@@ -227,6 +227,7 @@ export interface Dictionary {
     built: string;
     top: string;
     rights: string;
+    by: string;
   };
   palette: {
     placeholder: string;
