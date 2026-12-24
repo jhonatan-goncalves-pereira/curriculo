@@ -1,4 +1,4 @@
-import { BASE_PATH } from "@/lib/site";
+import { BASE_PATH, COMPANY } from "@/lib/site";
 import type { Dictionary } from "./types";
 
 const GH = "https://github.com/jhonatan-goncalves-pereira";
@@ -12,6 +12,7 @@ export const pt: Dictionary = {
   },
   nav: {
     items: [
+      { id: "company", label: "Empresa" },
       { id: "products", label: "Produtos" },
       { id: "about", label: "Sobre" },
       { id: "experience", label: "Experiência" },
@@ -71,6 +72,28 @@ export const pt: Dictionary = {
     ],
     photoAlt: "Retrato de Jhonatan Gonçalves Pereira",
     photoCaption: "Cariri, Ceará",
+  },
+  company: {
+    eyebrow: "Minha empresa",
+    title: ["Software com raiz", "no Cariri"],
+    lead: "Além do trabalho em instituições, fundei a Gonçalves Pereira Tecnologia, a minha empresa de software em Juazeiro do Norte.",
+    body: "Sistemas próprios para prefeituras, comércio e estudo. Sou o fundador e quem escreve o código: você fala direto com quem faz.",
+    visit: "Conhecer a empresa",
+    products: [
+      {
+        name: "Painel da Saúde do Município",
+        body: "Emendas, repasses do SUS e prazos da secretaria num só lugar, para os 184 municípios do Ceará. Só com dados públicos, sem nenhum dado de paciente.",
+        cta: "Abrir o painel",
+        href: COMPANY.healthPanel,
+      },
+      {
+        name: "Comanda Fácil",
+        body: "Comanda, cozinha e caixa para bar e restaurante, até quando a internet cai.",
+        cta: "Pedir uma demonstração",
+        href: `${COMPANY.whatsapp}?text=${encodeURIComponent("Olá, Jhonatan! Quero ver o Comanda Fácil.")}`,
+      },
+    ],
+    note: "Empresa em abertura. Os sistemas da URCA, do PET-Saúde e da residência PNAAT, mostrados abaixo, pertencem às instituições e não fazem parte dela.",
   },
   products: {
     eyebrow: "Produtos",

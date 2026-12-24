@@ -3,6 +3,7 @@ export type Lang = "pt" | "en";
 export type SectionId =
   | "home"
   | "about"
+  | "company"
   | "products"
   | "case"
   | "experience"
@@ -162,6 +163,15 @@ export interface Dictionary {
     principles: Principle[];
     photoAlt: string;
     photoCaption: string;
+  };
+  company: {
+    eyebrow: string;
+    title: [string, string];
+    lead: string;
+    body: string;
+    visit: string;
+    products: { name: string; body: string; cta: string; href: string }[];
+    note: string;
   };
   products: {
     eyebrow: string;

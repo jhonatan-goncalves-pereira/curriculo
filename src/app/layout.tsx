@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Geist_Mono, Kalam, Schibsted_Grotesk } from "next/font/google";
 import { pt } from "@/content/pt";
-import { BASE_PATH, SITE } from "@/lib/site";
+import { BASE_PATH, COMPANY, SITE } from "@/lib/site";
 import "./globals.css";
 
 // Texto e interface: grotesca firme, de jornal. As variáveis CSS mantêm os nomes
@@ -93,6 +93,7 @@ const jsonLd = {
       addressCountry: "BR",
     },
     worksFor: { "@type": "CollegeOrUniversity", name: "Universidade Regional do Cariri (URCA)" },
+    affiliation: { "@type": "Organization", name: "Gonçalves Pereira Tecnologia", url: COMPANY.url, sameAs: [COMPANY.instagram] },
     alumniOf: {
       "@type": "CollegeOrUniversity",
       name: "Instituto Federal do Ceará (IFCE) · Campus Crato",

@@ -14,6 +14,7 @@ Responda em português do Brasil. O site é bilíngue: todo texto existe em PT e
 | Currículo em PDF | `cv/pt.html` e `cv/en.html` (visual em `cv/cv.css`, fontes em `cv/fonts`); `npm run cv` gera os PDFs em `public/` |
 | Imagem de compartilhamento | `cv/og.html` (1200×630); o mesmo `npm run cv` salva `public/og.jpg`. Mudou a imagem? Suba o `?v=` de `OG_IMAGE` em `src/app/layout.tsx`, senão WhatsApp e LinkedIn mostram a antiga |
 
+- A seção **Empresa** (`company` em pt.ts/en.ts, `Company.tsx`, links em `COMPANY` de `src/lib/site.ts`) usa a marca da Gonçalves Pereira Tecnologia. Só produto próprio entra nela; sistema da URCA, do PET e do FIT, nunca.
 - A seção **Produtos** (`products` em pt.ts/en.ts, componente `src/components/sections/Products.tsx`) mostra os sistemas no ar com print da página inicial. Os prints ficam em `src/assets/products/` (JPEG 1440×900, tirados com o Edge headless) e são escolhidos por `ProductId`.
 - O primeiro item de `projects.items` vira o card grande, em destaque.
 - O botão "Baixar CV" usa `meta.cv` de cada idioma: quem vê o site em inglês baixa o CV em inglês.

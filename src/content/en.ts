@@ -1,4 +1,4 @@
-import { BASE_PATH } from "@/lib/site";
+import { BASE_PATH, COMPANY } from "@/lib/site";
 import type { Dictionary } from "./types";
 
 const GH = "https://github.com/jhonatan-goncalves-pereira";
@@ -12,6 +12,7 @@ export const en: Dictionary = {
   },
   nav: {
     items: [
+      { id: "company", label: "Company" },
       { id: "products", label: "Products" },
       { id: "about", label: "About" },
       { id: "experience", label: "Experience" },
@@ -71,6 +72,28 @@ export const en: Dictionary = {
     ],
     photoAlt: "Portrait of Jhonatan Gonçalves Pereira",
     photoCaption: "Cariri, Ceará",
+  },
+  company: {
+    eyebrow: "My company",
+    title: ["Software rooted", "in Cariri, Brazil"],
+    lead: "Alongside my work for public institutions, I founded Gonçalves Pereira Tecnologia, my own software company in Juazeiro do Norte.",
+    body: "Our own systems for city governments, small businesses and students. I am the founder and I write the code, so you talk directly to the person building it.",
+    visit: "Visit the company site",
+    products: [
+      {
+        name: "Municipal Health Dashboard",
+        body: "Federal health funding, transfers and reporting deadlines in one place, for all 184 cities in the state of Ceará. Public data only, with no patient data.",
+        cta: "Open the dashboard",
+        href: COMPANY.healthPanel,
+      },
+      {
+        name: "Comanda Fácil",
+        body: "Orders, kitchen and checkout for bars and restaurants, even when the internet goes down.",
+        cta: "Ask for a demo",
+        href: `${COMPANY.whatsapp}?text=${encodeURIComponent("Hi, Jhonatan! I would like to see Comanda Fácil.")}`,
+      },
+    ],
+    note: "Company registration in progress. The URCA, PET-Saúde and PNAAT residency systems shown below belong to those institutions and are not part of the company.",
   },
   products: {
     eyebrow: "Products",
