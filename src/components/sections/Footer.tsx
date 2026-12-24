@@ -52,7 +52,7 @@ export function Footer() {
       <div className="shell eyebrow flex flex-wrap items-center justify-between gap-3 border-t border-line py-5">
         {/* Built once, read for years: the client may know a newer year than the HTML. */}
         <span suppressHydrationWarning>
-          © {new Date().getFullYear()} {SITE.name}. {t.footer.rights}
+          © {new Date().getFullYear()} Gonçalves Pereira Tecnologia, {t.footer.by} {SITE.name}. {t.footer.rights}
         </span>
         <span>
           Juazeiro do Norte, CE{time ? ` · ${time}` : ""}

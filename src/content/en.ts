@@ -664,6 +664,7 @@ export const en: Dictionary = {
     built: "Designed and built by me with Next.js, WebGL and Motion.",
     top: "Back to top",
     rights: "All rights reserved.",
+    by: "by",
   },
   palette: {
     placeholder: "Go to, copy, open…",
