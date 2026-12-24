@@ -18,6 +18,7 @@ export const COMPANY = {
   url: "https://goncalves-pereira-tecnologia.vercel.app/",
   instagram: "https://www.instagram.com/gpereiratecnologia/",
   whatsapp: "https://wa.me/5588992909975",
+  checkoutDemo: "https://goncalves-pereira-tecnologia.vercel.app/#caixa",
   healthPanel: "https://painel-saude-nu.vercel.app/",
 } as const;
 
